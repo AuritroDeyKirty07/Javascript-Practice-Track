@@ -7,24 +7,24 @@ const mySym = Symbol("key1")
 
 
 const JsUser = {
-    name: "Hitesh",
-    "full name": "Hitesh Choudhary",
-    [mySym]: "mykey1",
+    name: "Auritro",
+    "full name": "Auritro Dey Kirty",
+    [mySym]: "mykey1", //Syntax to add symbol to object as key
     age: 18,
     location: "Jaipur",
-    email: "hitesh@google.com",
+    email: "auritro@google.com",
     isLoggedIn: false,
     lastLoginDays: ["Monday", "Saturday"]
 }
 
 // console.log(JsUser.email)
-// console.log(JsUser["email"])
+// console.log(JsUser["email"]) -> key might be something like "full name", this can't be accessed using 'dot' operator, hence Square Brackets
 // console.log(JsUser["full name"])
 // console.log(JsUser[mySym])
 
-JsUser.email = "hitesh@chatgpt.com"
+JsUser.email = "auritrochatgpt.com"
 // Object.freeze(JsUser)
-JsUser.email = "hitesh@microsoft.com"
+JsUser.email = "auritro@microsoft.com"
 // console.log(JsUser);
 
 JsUser.greeting = function(){
